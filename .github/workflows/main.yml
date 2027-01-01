@@ -1,0 +1,21 @@
+name: nodejs-pipeline
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+   runs-on: ubuntu-latest
+
+   steps:
+     - name: checkout code
+       uses: actions/checkout@v4
+
+     - name: Install Dependencies
+       run:  npm install
+
+     - name: Run Build
+       run: npm build
+
+     - name: Run tests
+       run: npm test
+  
