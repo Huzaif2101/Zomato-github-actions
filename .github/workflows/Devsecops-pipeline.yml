@@ -1,8 +1,15 @@
 name: Secure DevSecOps Pipeline 
 
-on: push: branches: - master - main workflow_dispatch: 
+on: 
+push: 
+  branches: 
+    - master 
+    - main 
+workflow_dispatch: 
 
-jobs: build_and_package: name: BUILD-JOB 
+jobs: 
+ build_and_package: 
+ name: BUILD-JOB 
 
 if: github.ref == 'refs/heads/master' && github.event_name == 'push' 
  
